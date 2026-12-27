@@ -141,6 +141,7 @@
         <span class="pill">支持桌面与手机</span>
       </div>
     </div>
+    <button class="theme-btn" id="langBtn" type="button">EN</button>
     <button class="theme-btn" id="themeBtn" type="button">切换主题</button>
   </div>
 
@@ -175,6 +176,7 @@
   </div>
 </div>
 <script>
+  document.getElementById('langBtn').addEventListener('click', () => { location.href = 'index_en.html'; });
   const btn = document.getElementById('themeBtn');
   btn.addEventListener('click', () => {
     const dark = document.documentElement.dataset.theme === 'dark';

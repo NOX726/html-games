@@ -1,20 +1,31 @@
 # HTML 游戏合集
 
-个人 HTML 游戏作品集，纯前端单文件实现，打开即玩，无需构建或联网。
+简体中文 | [English](README_EN.md)
+
+个人 HTML 游戏作品集，纯前端单文件实现，打开即玩，无需构建、安装或联网。
 
 ## 在线体验
 
-开启 GitHub Pages 后可通过仓库主页访问（Settings → Pages → Deploy from a branch → `main` / root）。
+已开启 GitHub Pages：https://nox726.github.io/html-games/
+
+| 页面 | 语言 | 链接 |
+|---|---|---|
+| 游戏大厅 | 简体中文 | [index.html](index.html) |
+| 游戏大厅 | English | [index_en.html](index_en.html) |
+| 扫雷 | 简体中文 | [minesweeper.html](minesweeper.html) |
+| 扫雷 | English | [minesweeper_en.html](minesweeper_en.html) |
+
+各页面右上角均有 **EN / 中文** 按钮可一键切换语言。
 
 ## 游戏列表
 
-| 游戏 | 文件 | 说明 |
+| 游戏 | 中文版 / 英文版 | 说明 |
 |---|---|---|
-| 扫雷 · Minesweeper | [minesweeper.html](minesweeper.html) | 初/中/高级与自定义棋盘、首点保护、BFS 空白展开、数字 chord 快速展开、九宫格提示线、明暗主题、Web Audio 合成音效、最佳成绩本地记录 |
+| 扫雷 · Minesweeper | [minesweeper.html](minesweeper.html) / [minesweeper_en.html](minesweeper_en.html) | 初/中/高级与自定义棋盘、首点保护、BFS 空白展开、数字 chord 快速展开、九宫格提示线、明暗主题、Web Audio 合成音效、最佳成绩本地记录 |
 
 ## 本地运行
 
-直接双击 `index.html` 打开游戏大厅，或用任意静态服务器：
+直接双击 `index.html`（中文）或 `index_en.html`（英文）打开游戏大厅，或用任意静态服务器：
 
 ```bash
 python3 -m http.server 8000
@@ -24,9 +35,9 @@ python3 -m http.server 8000
 ## 添加新游戏
 
 1. 把新的单文件游戏（如 `snake.html`）放到仓库根目录
-2. 在 `index.html` 的 `.grid` 中新增一张卡片，链接指向该文件，并把「已收录」数量 +1
-3. 在本 README 的表格中补一行
+2. 在 `index.html` 和 `index_en.html` 中各新增一张卡片，并把「已收录」数量 +1
+3. 在 `README.md` 和 `README_EN.md` 的表格中补一行
 
 ## 版权说明
 
-本仓库代码与素材版权归作者所有，仅作作品展示，未附加开源许可证；如需商业授权请联系作者。
+本仓库代码与素材版权归作者所有，仅作作品展示，未附加开源许可证；未经许可请勿用于商业分发。

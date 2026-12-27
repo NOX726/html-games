@@ -279,6 +279,7 @@
       </div>
     </div>
     <div class="tools">
+      <button class="icon-btn" id="langBtn" type="button" title="Switch language">EN</button>
       <button class="icon-btn" id="flagModeBtn" title="切换插旗模式 (F)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M5 21V4M5 4h11l-2 4 2 4H5"/>
@@ -862,6 +863,7 @@
     }
   });
 
+  document.getElementById('langBtn').addEventListener('click', () => { location.href = 'minesweeper_en.html'; });
   window.addEventListener('resize', () => { if (hintIndex !== null) showHint(hintIndex, true); });
 
   reset();
