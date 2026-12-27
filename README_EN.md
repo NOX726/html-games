@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="cover.png" alt="HTML Games cover" width="100%">
+</p>
+
 # HTML Games
 
 [简体中文](README.md) | English

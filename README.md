@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="cover.png" alt="HTML 游戏合集 · HTML Games 封面" width="100%">
+</p>
+
 # HTML 游戏合集
 
 简体中文 | [English](README_EN.md)
