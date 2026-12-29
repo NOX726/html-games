@@ -19,6 +19,17 @@ GitHub Pages is enabled for this repository: https://nox726.github.io/html-games
 | Minesweeper | 简体中文 | [minesweeper.html](minesweeper.html) |
 | Minesweeper | English | [minesweeper_en.html](minesweeper_en.html) |
 
+## Sharing in WeChat
+
+The game pages are compatible with the WeChat built-in browser (including older X5 / Android WebView). Send the **online link** directly in a WeChat chat to play:
+
+- Minesweeper: https://nox726.github.io/html-games/minesweeper.html
+- Game hub: https://nox726.github.io/html-games/
+
+> Send the **link**, not the `.html` file as an attachment — WeChat usually cannot render HTML files shared that way. If WeChat asks to open externally, tap **"···" → "Open in Browser"** at the top right.
+
+On mobile: tap to reveal, long-press to flag, tap a number for a 3×3 hint or quick open; scroll the board horizontally on Intermediate / Expert.
+
 ## Games
 
 | Game | Chinese / English | Description |
